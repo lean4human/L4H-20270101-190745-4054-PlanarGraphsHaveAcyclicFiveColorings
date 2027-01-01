@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "199f3ff6699f0d632f379d113a93935b1c93543215a9ab5d6275584f5e4d1d86",
-      "source": {
-        "revision": "826cc3985a109a76b0bee2f5fac15779a53b7e78",
-        "path": "README.md",
-        "sha256": "c119cbe606ffb011835682ba52735ffda5a79ff81c8fabec3d6f6eb6b61826ec",
-        "authors": [
-          "O. V. Borodin"
-        ],
-        "locator": "Open Problem Garden 46940, first discussion paragraph, Borodin’s theorem",
-        "prior_credit": "Borodin proved the common palette theorem. The Garden cites his paper and Postle, Smith-Roberge and Vicenzo describe the result on page three."
-      },
       "reading": {
         "en": {
           "statement": "Every finite simple planar graph has a proper vertex coloring with at most five colors in which each cycle uses at least three colors.",
@@ -35,7 +23,43 @@
           "title": "Borodin 的平面图无圈五色定理",
           "value": "这给出了所有顶点共用同一列表的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty graph has the empty coloring. Isolated vertices may take any allowed color. Forests have no cycle condition to check.",
+        "correspondence": {
+          "conclusion": "This gives the common-palette case of the conjecture.",
+          "correspondence": "Arcs are indexed by ordered pairs. Either direction gives a drawing of each undirected edge, and the intersection condition applies to distinct undirected edges. The common colors are the natural numbers strictly below the given bound. A cycle using at most two colors lies in one of the induced subgraphs, and every cycle of such a subgraph uses at most two colors.",
+          "definitions": "Graphs are finite, undirected and simple. A planar drawing has distinct vertex points and simple edge arcs whose interiors meet no vertex or other edge. Adjacent vertices must receive different colors. One common palette is available at all vertices. Acyclic means that every pair of colors induces a forest.",
+          "hypotheses": "All finite simple planar graphs, including disconnected graphs.",
+          "reviewer": "site-review-XslSy8xAnvyksIAaK8HLGH-gZsbSa7VNS0MoBf34-9E",
+          "scope": "The empty graph has the empty coloring. Isolated vertices may take any allowed color. Forests have no cycle condition to check.",
+          "source_statement": "Every finite simple planar graph has a proper vertex coloring with at most five colors in which each cycle uses at least three colors."
+        },
+        "dependencies": "SimpleGraph, finite vertex types, continuous injective arcs in the real plane, and natural number color labels. The induced two-color subgraphs use SimpleGraph.IsAcyclic.",
+        "domains": "All finite simple planar graphs, including disconnected graphs.",
+        "evidence": {
+          "audit_sha256": "7767c508e3ecb2c9d34b06b661d943e2b5ee90ceee3b039d10d1c6d328f4dba2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b7c9d655db22d01dbe0945be5ed5336c46370469839aa39d45fc4c8bd78023b4"
+        },
+        "nonvacuity": "A single edge admits a drawing by a line segment. Its two vertices can receive distinct colors even if their lists coincide.",
+        "preparer": "site-publication-826cc3985a109a76b0bee2f5fac15779a53b7e78",
+        "reviewer": "site-review-XslSy8xAnvyksIAaK8HLGH-gZsbSa7VNS0MoBf34-9E",
+        "source_sha256": "c119cbe606ffb011835682ba52735ffda5a79ff81c8fabec3d6f6eb6b61826ec",
+        "target_digest": "199f3ff6699f0d632f379d113a93935b1c93543215a9ab5d6275584f5e4d1d86"
+      },
+      "source": {
+        "authors": [
+          "O. V. Borodin"
+        ],
+        "locator": "Open Problem Garden 46940, first discussion paragraph, Borodin’s theorem",
+        "path": "README.md",
+        "prior_credit": "Borodin proved the common palette theorem. The Garden cites his paper and Postle, Smith-Roberge and Vicenzo describe the result on page three.",
+        "revision": "826cc3985a109a76b0bee2f5fac15779a53b7e78",
+        "sha256": "c119cbe606ffb011835682ba52735ffda5a79ff81c8fabec3d6f6eb6b61826ec"
+      },
+      "state": "ready",
+      "target_digest": "199f3ff6699f0d632f379d113a93935b1c93543215a9ab5d6275584f5e4d1d86"
     }
   }
 }
