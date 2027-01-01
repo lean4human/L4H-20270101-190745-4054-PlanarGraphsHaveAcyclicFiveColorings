@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-190745-4054-PlanarGraphsHaveAcyclicFiveColorings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "199f3ff6699f0d632f379d113a93935b1c93543215a9ab5d6275584f5e4d1d86",
+      "source": {
+        "revision": "826cc3985a109a76b0bee2f5fac15779a53b7e78",
+        "path": "README.md",
+        "sha256": "c119cbe606ffb011835682ba52735ffda5a79ff81c8fabec3d6f6eb6b61826ec",
+        "authors": [
+          "O. V. Borodin"
+        ],
+        "locator": "Open Problem Garden 46940, first discussion paragraph, Borodin’s theorem",
+        "prior_credit": "Borodin proved the common palette theorem. The Garden cites his paper and Postle, Smith-Roberge and Vicenzo describe the result on page three."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every finite simple planar graph has a proper vertex coloring with at most five colors in which each cycle uses at least three colors.",
+          "title": "Borodin’s acyclic five-color theorem",
+          "value": "This gives the common-palette case of the conjecture."
+        },
+        "zh": {
+          "statement": "每张有限简单平面图都能用至多五种颜色给顶点着色，使相邻顶点颜色不同，且每个圈都用到至少三种颜色。",
+          "title": "Borodin 的平面图无圈五色定理",
+          "value": "这给出了所有顶点共用同一列表的情形。"
+        }
+      }
+    }
+  }
 }
